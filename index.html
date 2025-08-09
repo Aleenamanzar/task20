@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechGear Store</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <h1 class="site-title">TechGear Store</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h2>Explore the Latest Tech Products</h2>
+            <p>Find the perfect gadget for your needs.</p>
+            <a href="#products" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Featured Products</h2>
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <img src="./smartphone.jpeg" alt="Smartphone" />
+                    <h3>Smartphone X1</h3>
+                    <p>Powerful performance in a sleek design.</p>
+                    <span class="price">$699</span>
+                    <button class="details-btn" data-product="1">View Details</button>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <img src="wirelessheadphone.jpeg" alt="Wireless Headphones" />
+                    <h3>Wireless Headphones</h3>
+                    <p>Crystal clear sound, all-day comfort.</p>
+                    <span class="price">$199</span>
+                    <button class="details-btn" data-product="2">View Details</button>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <img src="smartwatchpro.jpeg" alt="Smartwatch" />
+                    <h3>Smartwatch Pro</h3>
+                    <p>Track your health and stay connected.</p>
+                    <span class="price">$249</span>
+                    <button class="details-btn" data-product="3">View Details</button>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <img src="bluethooth speaker.jpeg" alt="Bluetooth Speaker" />
+                    <h3>Bluetooth Speaker</h3>
+                    <p>Rich sound, portable design.</p>
+                    <span class="price">$89</span>
+                    <button class="details-btn" data-product="4">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Popup -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <span class="close-btn" tabindex="0" aria-label="Close modal">&times;</span>
+            <div id="modal-details"></div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Have Questions?</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Submit</button>
+                <div id="form-success" class="form-success" aria-live="polite"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" title="Go to top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 TechGear Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
